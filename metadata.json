@@ -1,0 +1,6 @@
+{
+  "name": "NEON SIEGE",
+  "description": "Top-down cyberpunk neon arena survival shooter with wave bosses, power-ups, procedural synth audio, daily challenges, and an AI combat announcer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
